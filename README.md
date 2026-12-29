@@ -180,6 +180,6 @@ streamlit run densenet.py
 
 <div align="center">
 
-**Author:** Rohit Ranjan Kumar | B.Tech, Manipal University Jaipur
+**Author:** Navyaa Rustogi | B.Tech, Manipal University Jaipur
 
 </div>
